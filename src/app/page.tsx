@@ -31,7 +31,7 @@ const work = [
   },
   {
     name: "SPJRSD",
-    desc: "The community website for Sri Peddajeeyarla Sri Ramachandra Swamy Devasthanam, Cheruvugattu.",
+    desc: "The community website for Sri Parvathi Jadala Ramalingeshwara Swamy Devasthanam, Cheruvugattu.",
     href: "https://cheruvugattu.online",
     tag: "Web",
     pigment: "var(--mor)",
